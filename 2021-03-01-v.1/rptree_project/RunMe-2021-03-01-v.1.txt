@@ -1,0 +1,8 @@
+E:
+cd E:\Drive\Projects\01-Custom-Built\02-python-tree-gen\2021-03-01-v.1\rptree_project
+C:\Users\ABC\anaconda3\Scripts\activate.bat
+activate base
+python tree.py ../ -h
+mkdir bin
+python tree.py ../ -d -o ./bin/output_file_dir.md
+python tree.py ../ -o ./bin/output_file_full.md
